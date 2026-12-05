@@ -5,7 +5,7 @@
 <h1>Hi! 3la' Nazeem</h1>
 <h3>Student & junior Penetration Testing</h3>
 
-<a href=["YOUR_LINKEDIN_URL](https://www.linkedin.com/in/alaa-nazeem-6b9a77352/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+<a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/alaa-nazeem-6b9a77352/)](https://www.linkedin.com/in/alaa-nazeem-6b9a77352/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
 <a href="[YOUR_TRYHACKME_URL](https://tryhackme.com/p/alaanazeem725)"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white" /></a>
 <a href="[https://github.com/AlaaNazeem](https://github.com/alaanazeem725-stack)"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
