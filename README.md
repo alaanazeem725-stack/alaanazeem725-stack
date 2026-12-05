@@ -1,4 +1,4 @@
-html
+
 <div align="center" width="50">
 
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br> <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
@@ -45,7 +45,7 @@ html
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![VSCode](https://img.shields.io/badge/VS_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white)
 
-```cpp
+cpp
 // Simple description about me
 class AlaaNazeem {
 public:
@@ -70,11 +70,39 @@ public:
 ---
 
 ## 💬 Ask Me About
+🔐 **Aspiring Penetration Tester | Cybersecurity Student | C++ & Python**
 
-- C++ basics & OOP
-- Python fundamentals
-- Programming concepts for beginners
+I'm a cybersecurity student passionate about understanding how systems work, how vulnerabilities arise, and how they can be secured. My goal is to become a skilled Penetration Tester by combining strong technical fundamentals with hands-on practical experience.
 
+💻 **My Technical Background**
+
+🌐 **Networking:** CCNA-level knowledge of routing, switching, and network protocols.
+
+🐧 **Operating Systems:** Hands-on experience with operating system fundamentals, Linux environments, and command-line tools.
+
+⚙️ **Programming:** Knowledge of C++ and Python, which I use to strengthen my understanding of programming concepts, problem-solving, and security automation.
+
+🛡️ **What I'm Currently Focusing On**
+
+I'm continuously developing my offensive security skills, with a focus on:
+
+- 🔎 Reconnaissance and information gathering
+- 🧪 Vulnerability assessment
+- 🔓 Ethical exploitation techniques
+- 🐧 Linux and command-line proficiency
+- 💻 C++ fundamentals, OOP, and Python programming
+
+I believe that practical learning, consistency, and a strong understanding of fundamentals are essential to becoming a successful penetration tester. I always aim to follow ethical hacking principles and responsible disclosure practices.
+
+🚀 **Career Goals**
+
+I'm open to entry-level cybersecurity opportunities, internships, and collaborations where I can contribute, learn from experienced professionals, and continue growing in the field of cybersecurity.
+
+🤝 **Let's Connect!**
+
+If you're working in cybersecurity, interested in ethical hacking, or looking for motivated talent, I'd be happy to connect and exchange knowledge.
+
+**Learn • Practice • Secure • Repeat 🔁**
 ---
 
 ## ⚡ Fun Fact
@@ -93,5 +121,3 @@ public:
 
 **Code → Error → Fix → Learn → Repeat 🔁**
 
-```
-```
