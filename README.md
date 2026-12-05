@@ -92,7 +92,7 @@ public:
 
 ## 📫 Connect With Me
 
-<div align="center">
+<div >
 
 <a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/alaa-nazeem-6b9a77352/)">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
