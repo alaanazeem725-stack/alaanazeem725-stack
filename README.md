@@ -102,22 +102,31 @@ I'm open to entry-level cybersecurity opportunities, internships, and collaborat
 
 If you're working in cybersecurity, interested in ethical hacking, or looking for motivated talent, I'd be happy to connect and exchange knowledge.
 
-**Learn • Practice • Secure • Repeat 🔁**
 ---
 
-## ⚡ Fun Fact
+## ⚡ Beyond the Code
 
-> I enjoy debugging more than writing code 😄
+> 🔍 I enjoy solving problems, exploring how things work, and learning something new every day.
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<a href="https://github.com/AlaaNazeem">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AlaaNazeem&show_icons=true&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/AlaaNazeem">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlaaNazeem&layout=compact&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=AlaaNazeem&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=AlaaNazeem\&show_icons=true\&theme=tokyonight)" width="48%" /> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AlaaNazeem&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=AlaaNazeem\&layout=compact\&theme=tokyonight)" width="48%" />
+### 💻 Keep Learning. Keep Building. Keep Securing. 🔐
 
-\</div>
-
----
-
-**Code → Error → Fix → Learn → Repeat 🔁**
+</div>
 
