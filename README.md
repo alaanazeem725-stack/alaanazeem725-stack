@@ -1,72 +1,51 @@
-&#x20;\<div align="center" width="50">
+ <div align="center" width="50">
 
-\<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true](https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true)" alt="Hello Coders" width="60%"/>
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br> <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
-\<br>
+<h1>Hi! 3la' Nazeem</h1>
+<h3>Student & junior Penetration Testing</h3>
 
-\<img src="[https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true](https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true)" alt="Workspace" width="40%"/>
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+<a href="YOUR_TRYHACKME_URL"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white" /></a>
+<a href="https://github.com/AlaaNazeem"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
 
-\<h1>Hi! 3la' Nazeem\</h1>
-\<h3>Student & Junior Penetration Tester\</h3>
+<details>
+<p><strong> <summary> Busy coding & Vibing to 🎧 </summary> </strong></p>
 
+</details>
 
+![Profile Views](https://komarev.com/ghpvc/?username=AlaaNazeem&style=flat&color=orange&label=PROFILE+VIEWS)
 
-\
-
-
-\<br>
-
-\<details> \<summary>\<strong>Busy Coding & Vibing to 🎧\</strong>\</summary>
-
-Always learning, coding, and exploring new technologies.
-
-\</details>
-
-
-
-\</div>
+</div>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 Student learning Programming and CyberSecurity.
-- 💻 Learning Python, C++, C, Bash Scripting, and Linux.
-- 🔐 Interested in CyberSecurity and Penetration Testing.
-- 🧠 Interested in Problem Solving, Networking, and Linux.
-- 🌱 Currently improving my programming and cybersecurity skills.
-
+* 🎓 Student learning programming and CyberSecurity
+* 💻 Beginner developer with **Python** & **C++** & **BashScrip** & **cmd** & **Linux** & **Cyber_Security** & **Penetration_Testing** 
+* 🧠 Interested in problem solving & fundamentals & Linux & Network
+* 🌱 Currently improving my OOP & data structures skills
+  
 ---
 
 ## 🛠️ Languages & Tools
 
-
-
-
-
-
-
-\
-
+![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![VSCode](https://img.shields.io/badge/VS_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white)
 
 ```cpp
-// A little about me
+// Simple description about me
 class AlaaNazeem {
 public:
-    string role = "Student & Junior Penetration Tester";
-
-    string languages[] = {
-        "Python", "C++", "C", "Bash"
-    };
-
-    string interests[] = {
-        "CyberSecurity",
-        "Penetration Testing",
-        "Linux",
-        "Networking"
-    };
-
-    string goal = "Become a skilled Penetration Tester";
+    string role = "Student & Beginner Programmer";
+    string languages[2] = {"Python", "C++" ,"Bash" ,"C"};
+    string goal = "Become a strong software developer";
 };
 ```
 
@@ -74,24 +53,21 @@ public:
 
 ## 📚 Currently Learning
 
-- Object Oriented Programming (C++)
-- Problem Solving
-- Data Structures & Algorithms
-- Linux Administration
-- Computer Networking
-- CyberSecurity Fundamentals
-- Penetration Testing
-- Git & GitHub
+* Object Oriented Programming for C++ (OOP)
+* Problem Solving
+* Data Structures for C++ (Basics)
+* Linux (Basics)
+* Network (Basics)
+* CyberSecurity (Basics)
+* Git & GitHub
 
 ---
 
 ## 💬 Ask Me About
 
-- C++ Basics & OOP
-- Python Fundamentals
-- Linux Basics
-- Networking Fundamentals
-- Programming Concepts
+* C++ basics & OOP
+* Python fundamentals
+* Programming concepts for beginners
 
 ---
 
@@ -101,20 +77,13 @@ public:
 
 ---
 
-## 📊 GitHub Statistics
+<div align="center">
 
-\<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=AlaaNazeem&show_icons=true&theme=tokyonight" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlaaNazeem&layout=compact&theme=tokyonight" width="48%" />
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=AlaaNazeem&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=AlaaNazeem\&show_icons=true\&theme=tokyonight)" width="48%"/>
-
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AlaaNazeem&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=AlaaNazeem\&layout=compact\&theme=tokyonight)" width="48%"/>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
-
-### Code → Error → Fix → Learn → Repeat 🔁
-
-\</div>
+**Code → Error → Fix → Learn → Repeat 🔁**
