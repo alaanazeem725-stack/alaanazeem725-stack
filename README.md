@@ -42,7 +42,7 @@
 class AlaaNazeem {
 public:
     string role = "Student & Beginner Programmer";
-    string languages[2] = {"Python", "C++"};
+    string languages[2] = {"Python", "C++" ,"Bash" ,"C"};
     string goal = "Become a strong software developer";
 };
 ```
