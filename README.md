@@ -10,6 +10,11 @@ html
 <a href="alaanazeem725@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
 <a href="https://tryhackme.com/p/alaanazeem725"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white" /></a>
 <a href="https://github.com/alaanazeem725-stack"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
+<a href="https://wa.me/201004654278">
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white" />
+</a>
+<a href="https://www.facebook.com/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white" /></a>
+
 
 <details>
 <p><strong> <summary> Busy coding & Vibing to 🎧 </summary> </strong></p>
