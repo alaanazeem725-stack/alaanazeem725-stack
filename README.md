@@ -113,16 +113,16 @@ If you're working in cybersecurity, interested in ethical hacking, or looking fo
 
 ## 📊 GitHub Statistics
 
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
 <div align="center">
 
-<a href="https://github.com/alaanazeem725-stack">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=alaanazeem725-stack&show_icons=true&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/alaanazeem725-stack">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alaanazeem725-stack&layout=compact&theme=tokyonight&hide_border=true" />
-</a>
+<img width="48%" src="./profile/stats.svg" alt="GitHub Stats" />
+<img width="48%" src="./profile/top-langs.svg" alt="Top Languages" />
 
 </div>
+
 
 ---
 
