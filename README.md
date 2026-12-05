@@ -3,7 +3,7 @@
 
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br> <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace"  width="40%"/><br>
 
-<h1>أHi! 3laa Nazeem</h1>
+<h1>Hi! 3la' Nazeem</h1>
 <h3>Student & Beginner Programmer</h3>
 
 <details>
@@ -21,9 +21,9 @@
 
 ## 🚀 About Me
 
-* 🎓 Student learning programming step by step
-* 💻 Beginner developer with **Python** & **C++** & **BashScrip** & **cmd**
-* 🧠 Interested in problem solving & fundamentals
+* 🎓 Student learning programming and CyberSecurity
+* 💻 Beginner developer with **Python** & **C++** & **BashScrip** & **cmd** & **Linux** & **Cyber_Security** & **Penetration_Testing** 
+* 🧠 Interested in problem solving & fundamentals & Linux & Network
 * 🌱 Currently improving my OOP & data structures skills
   
 ---
@@ -51,9 +51,9 @@ public:
 
 ## 📚 Currently Learning
 
-* Object Oriented Programming (OOP)
+* Object Oriented Programming for C++ (OOP)
 * Problem Solving
-* Data Structures (Basics)
+* Data Structures for C++ (Basics)
 * Linux (Basics)
 * Network (Basics)
 * CyberSecurity (Basics)
