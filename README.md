@@ -108,14 +108,16 @@ If you're working in cybersecurity, interested in ethical hacking, or looking fo
 
 > 🔍 I enjoy solving problems, exploring how things work, and learning something new every day.
 
-## 📊 GitHub Statistics
+
+---
+
+<h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
 
 <a href="https://github.com/AlaaNazeem">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AlaaNazeem&show_icons=true&theme=tokyonight&hide_border=true" />
 </a>
-
 <a href="https://github.com/AlaaNazeem">
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlaaNazeem&layout=compact&theme=tokyonight&hide_border=true" />
 </a>
@@ -126,7 +128,6 @@ If you're working in cybersecurity, interested in ethical hacking, or looking fo
 
 <div align="center">
 
-### 💻 Keep Learning. Keep Building. Keep Securing. 🔐
+**⚡ Curious Mind. Technical Skills. Security Focus. 🔐**
 
 </div>
-
