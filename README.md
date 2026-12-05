@@ -111,15 +111,15 @@ If you're working in cybersecurity, interested in ethical hacking, or looking fo
 
 ---
 
-<h2 align="center">📊 GitHub Stats</h2>
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<a href="https://github.com/AlaaNazeem">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AlaaNazeem&show_icons=true&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/alaanazeem725-stack">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=alaanazeem725-stack&show_icons=true&theme=tokyonight&hide_border=true" />
 </a>
-<a href="https://github.com/AlaaNazeem">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlaaNazeem&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/alaanazeem725-stack">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alaanazeem725-stack&layout=compact&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
@@ -128,6 +128,6 @@ If you're working in cybersecurity, interested in ethical hacking, or looking fo
 
 <div align="center">
 
-**⚡ Curious Mind. Technical Skills. Security Focus. 🔐**
+### 🔐 Aspiring Penetration Tester
+**Building Knowledge • Developing Skills • Practicing Security**
 
-</div>
